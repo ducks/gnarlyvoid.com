@@ -15,18 +15,18 @@
   <title>{% block title %}{{ config.title }}{% endblock %}</title>
 
   {# Meta Description #}
-  {% if page.description %}
+  {% if page?.description %}
   <meta name="description" content="{{ page.description }}">
-  {% elif page.summary %}
+  {% elif page?.summary %}
   <meta name="description" content="{{ page.summary }}">
   {% else %}
   <meta name="description" content="{{ config.description }}">
   {% endif %}
 
   {# Canonical URL #}
-  {% if page %}
+  {% if page is defined %}
   <link rel="canonical" href="{{ page.permalink }}">
-  {% elif section %}
+  {% elif section is defined %}
   <link rel="canonical" href="{{ section.permalink }}">
   {% else %}
   <link rel="canonical" href="{{ config.base_url }}">
@@ -34,47 +34,47 @@
 
   {# Open Graph #}
   <meta property="og:site_name" content="{{ config.title }}">
-  <meta property="og:title" content="{% block og_title %}{% if page %}{{ page.title }}{% else %}{{ config.title }}{% endif %}{% endblock %}">
-  {% if page.description %}
+  <meta property="og:title" content="{% block og_title %}{% if page is defined %}{{ page.title }}{% else %}{{ config.title }}{% endif %}{% endblock %}">
+  {% if page?.description %}
   <meta property="og:description" content="{{ page.description }}">
-  {% elif page.summary %}
+  {% elif page?.summary %}
   <meta property="og:description" content="{{ page.summary }}">
   {% else %}
   <meta property="og:description" content="{{ config.description }}">
   {% endif %}
-  <meta property="og:type" content="{% if page %}article{% else %}website{% endif %}">
-  {% if page %}
+  <meta property="og:type" content="{% if page is defined %}article{% else %}website{% endif %}">
+  {% if page is defined %}
   <meta property="og:url" content="{{ page.permalink }}">
-  {% elif section %}
+  {% elif section is defined %}
   <meta property="og:url" content="{{ section.permalink }}">
   {% else %}
   <meta property="og:url" content="{{ config.base_url }}">
   {% endif %}
-  {% if page.extra.preview_image %}
-  <meta property="og:image" content="{{ get_url(path=page.extra.preview_image) }}">
+  {% if page?.extra?.preview_image %}
+  <meta property="og:image" content="{{ get_url(path=page.extra?.preview_image) }}">
   <meta property="og:image:alt" content="{{ page.title }}">
   {% endif %}
-  {% if page.date %}
+  {% if page?.date %}
   <meta property="article:published_time" content="{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%z') }}">
   {% endif %}
-  {% if page.taxonomies.tags %}
-  {% for tag in page.taxonomies.tags %}
+  {% if page?.taxonomies?.tags %}
+  {% for tag in page.taxonomies?.tags %}
   <meta property="article:tag" content="{{ tag }}">
   {% endfor %}
   {% endif %}
 
   {# Twitter Card #}
-  <meta name="twitter:card" content="{% if page.extra.preview_image %}summary_large_image{% else %}summary{% endif %}">
-  <meta name="twitter:title" content="{% if page %}{{ page.title }}{% else %}{{ config.title }}{% endif %}">
-  {% if page.description %}
+  <meta name="twitter:card" content="{% if page?.extra?.preview_image %}summary_large_image{% else %}summary{% endif %}">
+  <meta name="twitter:title" content="{% if page is defined %}{{ page.title }}{% else %}{{ config.title }}{% endif %}">
+  {% if page?.description %}
   <meta name="twitter:description" content="{{ page.description }}">
-  {% elif page.summary %}
+  {% elif page?.summary %}
   <meta name="twitter:description" content="{{ page.summary }}">
   {% else %}
   <meta name="twitter:description" content="{{ config.description }}">
   {% endif %}
-  {% if page.extra.preview_image %}
-  <meta name="twitter:image" content="{{ get_url(path=page.extra.preview_image) }}">
+  {% if page?.extra?.preview_image %}
+  <meta name="twitter:image" content="{{ get_url(path=page.extra?.preview_image) }}">
   <meta name="twitter:image:alt" content="{{ page.title }}">
   {% endif %}
 
@@ -94,9 +94,9 @@
     <div class="zig-zag-line zig-zag-top"></div>
 
     <nav>
-      <a href="/" {% if current_path == "/" or current_path is starting_with("/voids") %}class="active"{% endif %}>Voids</a>
-      <a href="/about" {% if current_path is starting_with("/about") %}class="active"{% endif %}>About</a>
-      <a href="/tags" {% if current_path is starting_with("/tags") %}class="active"{% endif %}>Tags</a>
+      <a href="/" {% if current_path == "/" or current_path[:6] == "/voids" %}class="active"{% endif %}>Voids</a>
+      <a href="/about" {% if current_path[:6] == "/about" %}class="active"{% endif %}>About</a>
+      <a href="/tags" {% if current_path[:5] == "/tags" %}class="active"{% endif %}>Tags</a>
     </nav>
 
     <div class="zig-zag-line zig-zag-bottom"></div>
@@ -112,9 +112,9 @@
       <div class="zig-zag-line zig-zag-left"></div>
 
       <nav>
-        <a href="/" {% if current_path == "/" or current_path is starting_with("/voids") %}class="active"{% endif %}>Voids</a>
-        <a href="/about" {% if current_path is starting_with("/about") %}class="active"{% endif %}>About</a>
-        <a href="/tags" {% if current_path is starting_with("/tags") %}class="active"{% endif %}>Tags</a>
+        <a href="/" {% if current_path == "/" or current_path[:6] == "/voids" %}class="active"{% endif %}>Voids</a>
+        <a href="/about" {% if current_path[:6] == "/about" %}class="active"{% endif %}>About</a>
+        <a href="/tags" {% if current_path[:5] == "/tags" %}class="active"{% endif %}>Tags</a>
       </nav>
 
       <div class="zig-zag-line zig-zag-right"></div>
