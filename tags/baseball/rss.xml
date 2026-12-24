@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Gnarly Void - baseball</title>
+      <link>https://gnarlyvoid.com</link>
+      <description>Tufted fiber art, weaving, pottery, and handmade objects by Jake Goldsborough in the Pacific Northwest.</description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://gnarlyvoid.com/tags/baseball/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Grand Salami</title>
+          <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+          <author>site@gnarlyvoid.com (Jake Goldsborough)</author>
+          <link>https://gnarlyvoid.com/voids/grand-salami/</link>
+          <guid>https://gnarlyvoid.com/voids/grand-salami/</guid>
+          <description xml:base="https://gnarlyvoid.com/voids/grand-salami/">&lt;p&gt;I made a baseball. It has its own chair.&lt;/p&gt;
+&lt;p&gt;On the frame it was two long, cream-colored peanut shapes. The part I
+like is how the fat end of one wraps around the skinny middle of the
+other. Do that twice and you&#39;ve got a ball.&lt;/p&gt;
+&lt;p&gt;For a while it looked like a giant lump of dough. Then the red stitches
+went in. Each one pinches the pile a little, so there&#39;s a row of dimples
+all the way around the seam.&lt;/p&gt;
+&lt;p&gt;I&#39;m going to need a bigger glove.&lt;/p&gt;
+</description>
+      </item>
+    </channel>
+</rss>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Gnarly Void - meme</title>
+      <link>https://gnarlyvoid.com</link>
+      <description>Tufted fiber art, weaving, pottery, and handmade objects by Jake Goldsborough in the Pacific Northwest.</description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://gnarlyvoid.com/tags/meme/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Bold and Brash</title>
+          <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+          <author>site@gnarlyvoid.com (Jake Goldsborough)</author>
+          <link>https://gnarlyvoid.com/voids/bold-and-brash/</link>
+          <guid>https://gnarlyvoid.com/voids/bold-and-brash/</guid>
+          <description xml:base="https://gnarlyvoid.com/voids/bold-and-brash/">&lt;p&gt;Squidward&#39;s Bold and Brash, given the full textile treatment.&lt;/p&gt;
+&lt;p&gt;The teal figure stretches across a field of yellow and orange, all long limbs,
+one large eye, and a nose that gets its own share of the composition. Thick black
+lines hold the shape together. The shaggy blue-green pile stands out against the
+tighter texture of the background, giving the painted figure a little extra bulk.&lt;/p&gt;
+&lt;p&gt;The frame is yarn too. An ochre band runs between heavy black borders, with a
+wavy outer edge that makes the whole thing look slightly inflated. A painting
+with this much confidence deserves a frame, even if neither is rigid enough to
+take itself seriously.&lt;/p&gt;
+&lt;p&gt;It already belongs in the trash, according to the critic. Naturally, I made it
+out of yarn and framed it.&lt;/p&gt;
+</description>
+      </item>
+      <item>
+          <title>Shocked Pikachu</title>
+          <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
+          <author>site@gnarlyvoid.com (Jake Goldsborough)</author>
+          <link>https://gnarlyvoid.com/voids/shocked-pikachu/</link>
+          <guid>https://gnarlyvoid.com/voids/shocked-pikachu/</guid>
+          <description xml:base="https://gnarlyvoid.com/voids/shocked-pikachu/">&lt;p&gt;The shocked Pikachu meme, as a rug.&lt;/p&gt;
+&lt;p&gt;The whole face is one flat field of yellow, cut to the silhouette so the ears
+reach up and out past any frame. There is almost nothing inside it: two round
+black eyes, a dot of a nose, a small pink mouth held open, and the red cheeks
+sitting low and wide. The black ear tips and the heavy contour around the
+outside are the only other marks.&lt;/p&gt;
+&lt;p&gt;Everything hinges on the eyes. Each one carries a single white loop, set
+slightly off center, and that off-center placement is the entire expression.
+Move it a few tufts and the face is calm. Where it is now, the face is caught.&lt;/p&gt;
+&lt;p&gt;The pile keeps the yellow uneven enough that it does not read as a print, and
+the mouth and cheeks pick up a little shadow along their edges where the color
+changes. The cut edge is where the tufting shows most, with the black backing
+outline pulled a little rough around the ears.&lt;/p&gt;
+&lt;p&gt;It is a joke that has been repeated a few million times, made slowly by hand
+out of yarn. That is probably the funniest version of it.&lt;/p&gt;
+</description>
+      </item>
+    </channel>
+</rss>
